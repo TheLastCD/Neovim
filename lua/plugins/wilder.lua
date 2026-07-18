@@ -12,7 +12,8 @@
 --   })
 -- ))
 --
-vim.g.python3_host_prog = '/usr/bin/python3'
+-- vim.g.python3_host_prog = '/usr/bin/python3'
+
 
 local wilder = require('wilder')
 wilder.setup({modes = {':', '/', '?'}})
@@ -22,7 +23,9 @@ wilder.set_option('renderer', wilder.popupmenu_renderer(
       border = 'Normal',
     },
     border = 'rounded',
-    left = { ' ', wilder.popupmenu_devicons() },
+    -- popupmenu_devicons() can trigger Vimscript Funcref errors in some setups;
+    -- use a minimal left column instead to avoid E704/Funcref issues.
+    left = { ' ' },
     right = { ' ', wilder.popupmenu_scrollbar() },
   })
 ))

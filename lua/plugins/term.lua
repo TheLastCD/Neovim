@@ -23,3 +23,4 @@ vim.keymap.set('n', '<leader>Zs', function()
   myterm:toggle()
 end, { noremap = true, silent = true, desc = "Spotify Player" })
 
+

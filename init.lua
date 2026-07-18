@@ -128,4 +128,8 @@ require("plugins.copilot")
 require("plugins.compile")
 require("plugins.party")
 -- require("plugins.esp")
+local _ok_toolbox, _toolbox_mod = pcall(require, "plugins.toolbox_python")
+if _ok_toolbox and type(_toolbox_mod.setup) == 'function' then
+	_toolbox_mod.setup()
+end
 end, 100)
