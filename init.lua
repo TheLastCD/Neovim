@@ -87,10 +87,8 @@ Plug('folke/snacks.nvim') -- required for esp32 code
 
 
 --Custom Plugins/local paths
-Plug('TheLastCD/simple-note.nvim')
--- local local_plugin_path = vim.fn.expand('~/git/personal/simple-note.nvim')
--- vim.opt.runtimepath:append(local_plugin_path)
-
+Plug('TheLastCD/simple-note.nvim') --simple note taking app
+Plug('TheLastCD/toolbox-dev.nvim') --toolbox build env
 
 vim.call('plug#end')
 
@@ -126,10 +124,7 @@ require("plugins.wilder")
 require("plugins.notes")
 require("plugins.copilot")
 require("plugins.compile")
+require("plugins.toolbox")
 require("plugins.party")
 -- require("plugins.esp")
-local _ok_toolbox, _toolbox_mod = pcall(require, "plugins.toolbox_python")
-if _ok_toolbox and type(_toolbox_mod.setup) == 'function' then
-	_toolbox_mod.setup()
-end
 end, 100)
