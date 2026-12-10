@@ -146,33 +146,34 @@ install_system_packages() {
 				ripgrep fd-find fzf bat jq tmux shellcheck lua5.4 luarocks \
 				python3 python3-pip python3-venv nodejs npm clang-format cppcheck \
 				golang cargo neovim
-			install_optional_packages xclip wl-clipboard
+			install_optional_packages xclip wl-clipboard toolbox
 			;;
 		dnf)
 			install_required_packages \
 				git curl unzip tar gzip xz gcc gcc-c++ make pkgconf-pkg-config cmake \
 				ripgrep fd-find fzf bat jq tmux ShellCheck lua luarocks \
 				python3 python3-pip nodejs npm clang-tools-extra cppcheck go cargo neovim
-			install_optional_packages xclip wl-clipboard
+			install_optional_packages xclip wl-clipboard toolbox
 			;;
 		pacman)
 			install_required_packages \
 				git curl unzip tar gzip xz base-devel pkgconf cmake ripgrep fd fzf \
 				bat jq tmux shellcheck lua luarocks python python-pip nodejs npm \
 				clang cppcheck go rust neovim
-			install_optional_packages xclip wl-clipboard
+			install_optional_packages xclip wl-clipboard toolbox
 			;;
 		zypper)
 			install_required_packages \
 				git curl unzip tar gzip xz gcc gcc-c++ make pkg-config cmake \
 				ripgrep fd fzf bat jq tmux ShellCheck lua54 luarocks python3 \
 				python3-pip nodejs npm clang-tools cppcheck go rust neovim
-			install_optional_packages xclip wl-clipboard
+			install_optional_packages xclip wl-clipboard toolbox
 			;;
 		brew)
 			install_required_packages \
 				git curl unzip xz cmake pkg-config ripgrep fd fzf bat jq tmux \
 				shellcheck lua luarocks python node clang-format cppcheck go rust neovim
+			install_optional_packages toolbox
 			;;
 	esac
 
