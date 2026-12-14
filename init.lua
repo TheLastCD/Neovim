@@ -73,6 +73,7 @@ Plug('CopilotC-Nvim/CopilotChat.nvim')
 
 --misc
 Plug('lewis6991/gitsigns.nvim') --git
+Plug('tpope/vim-fugitive')
 Plug('cshuaimin/ssr.nvim') -- Search and Replace
 Plug('folke/persistence.nvim') -- Session Managment
 Plug('esensar/nvim-dev-container') -- Dev container support
@@ -126,5 +127,6 @@ require("plugins.copilot")
 require("plugins.compile")
 require("plugins.toolbox")
 require("plugins.party")
+require("plugins.fugitive")
 -- require("plugins.esp")
 end, 100)
