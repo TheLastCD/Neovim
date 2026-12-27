@@ -81,6 +81,7 @@ Plug('fei6409/log-highlight.nvim') -- log highlighting
 Plug('alec-gibson/nvim-tetris') --tetris ;)
 Plug('TheLastCD/party-parrot.nvim')
 Plug('folke/snacks.nvim') -- required for esp32 code
+Plug('Civitasv/cmake-tools.nvim')
 
 --esp32/microcontroller
 -- Plug('Aietes/esp32.nvim')
@@ -128,5 +129,6 @@ require("plugins.compile")
 require("plugins.toolbox")
 require("plugins.party")
 require("plugins.fugitive")
+require("plugins.cmake-tools")
 -- require("plugins.esp")
 end, 100)

@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../../../git/personal/toolbox-dev.nvim"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
